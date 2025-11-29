@@ -38,7 +38,7 @@ export default function Home() {
             </a>
 
             <a
-              href="/She روق.pdf"
+              href="/ShoroukTaha_CV.pdf"
               className={styles.socialBtn}
               download
             >
@@ -49,7 +49,7 @@ export default function Home() {
 
         <div className={styles.imageWrapper}>
           <img
-            src="/Images/personal pic.jpg"
+            src="/Images/Personal pic.png"
             alt="Shorouk"
             className={styles.profileImg}
           />

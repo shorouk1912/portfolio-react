@@ -1,42 +1,63 @@
 import "bootstrap/dist/css/bootstrap.min.css";
-import './Projects.css'
+import "./Projects.css";
+
 export default function Projects() {
   const projectList = [
     {
       title: "Portfolio Website",
-      description: "Personal portfolio built with HTML, CSS.",
-      image: "/Images/portoflio.png",
+      description: "Personal portfolio built with React, showcasing my skills and projects in front-end development.",
+      image: "/Images/portoflio web site.png",
+      live: "https://portfolio-react-eta-nine.vercel.app/",
       github: "https://github.com/shorouk1912/My-portfolio.git",
     },
     {
-      title: "Flowers",
-      description: "Responsive store front with cart and product filters.",
-      image: "/Images/flower.png",
-      github: "https://github.com/shorouk1912/flowers.git",
+      title: "Calculator",
+      description: "A functional web-based calculator application, demonstrating proficiency in basic JavaScript logic and UI implementation",
+      image: "/Images/Calculator.png",
+      live: "https://code-alpha-calculator-neon.vercel.app/",
+      github: "https://github.com/shorouk1912/CodeAlpha_Calculator",
     },
     {
-      title: "Food",
-      description: "Healthy food UI website.",
-      image: "/Images/food.png",
-      github: "https://github.com/shorouk1912/healty-food.git",
+      title: "image-gallery",
+      description: "An interactive image gallery application, featuring dynamic loading and display of images, built with modern web technologies",
+      image: "/Images/Gallery.png",
+      live: "https://code-alpha-image-gallery-rust.vercel.app/",
+      github: "https://github.com/shorouk1912/CodeAlpha_ImageGallery",
     },
     {
-      title: "Houses",
-      description: "Real estate landing page.",
-      image: "/Images/houses.png",
-      github: "https://github.com/shorouk1912/houses.git",
+      title: "bremer-resturant",
+      description: "A responsive landing page for a restaurant, designed to showcase the menu and ambiance with a clean, modern user interface.",
+      image: "/Images/Bremer Restaurant.png",
+      live: "https://bremer-resturant.vercel.app/",
+      github: "https://github.com/shorouk1912/Bremer-Resturant",
     },
     {
-      title: "Bootstrap Site",
-      description: "Website using Bootstrap only.",
-      image: "/Images/bootstrap.png",
-      github: "https://github.com/shorouk1912/bootstrap-site",
+      title: "simple-system",
+      description: "A basic system interface, likely for data entry or management, demonstrating fundamental CRUD (Create, Read, Update, Delete) concepts",
+      image: "/Images/simple system.jpg",
+      live: "https://simple-system-hdzq.vercel.app/",
+      github: "https://github.com/shorouk1912/Simple-System",
     },
     {
-      title: "Shoes",
-      description: "E-commerce landing page for shoes.",
-      image: "/Images/shoes.png",
-      github: "https://github.com/shorouk1912/shoes.git",
+      title: "Continuous Charity for My Dad",
+      description: "A dedicated website for a continuous charity project, designed for simplicity and clear communication of the cause.",
+      image: "/Images/Continuous Charity.jpg",
+      live: "https://baba-tau.vercel.app/",
+      github: "https://github.com/shorouk1912/Baba",
+    },
+    {
+      title: "simple-error-page",
+      description: "A custom-designed, user-friendly error page (e.g., 404 page) to enhance the user experience on a website.",
+      image: "/Images/simple error page.jpg",
+      live: "https://simple-error-page.vercel.app/",
+      github: "https://github.com/shorouk1912/Simple-Error-page",
+    },
+    {
+      title: "Weather App",
+      description: "A weather application that fetches and displays real-time weather data, demonstrating API integration and state management",
+      image: "/Images/weather app.jpg",
+      live: "https://weather-app-n23p.vercel.app/",
+      github: "https://github.com/shorouk1912/Weather-app",
     },
   ];
 
@@ -74,14 +95,24 @@ export default function Projects() {
                       {project.title}
                     </h3>
                     <p>{project.description}</p>
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn-dark mt-2"
-                    >
-                      <i className="fab fa-github me-2"></i> View on GitHub
-                    </a>
+                    <div className="d-flex flex-wrap gap-2 mt-2">
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-success"
+                      >
+                        <i className="fas fa-globe me-2"></i> View Live
+                      </a>
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-dark"
+                      >
+                        <i className="fab fa-github me-2"></i> View Code
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
