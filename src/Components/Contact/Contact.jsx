@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaLinkedin, FaMobileAlt } from "react-icons/fa";
 import { MdLocationOn } from "react-icons/md";
 
 export default function Contact() {
@@ -63,7 +63,7 @@ export default function Contact() {
                 Mansoura, Egypt
               </p>
               <p className="d-flex align-items-center">
-                <FaEnvelope className="me-2 text-success" />
+                <FaMobileAlt className="me-2 text-success" />
                 +201032977116
               </p>
               <div className="mt-4">

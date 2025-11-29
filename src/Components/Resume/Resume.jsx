@@ -12,19 +12,32 @@ export default function Resume() {
         {/* Work Experience */}
         <div className="mb-5">
           <h4 className="text-pink fw-bold mb-3">Work Experience</h4>
-
           <div className="mb-4">
-            <h5 className="fw-bold">
-              Web Developer - National Telecommunication Institute
-            </h5>
-            <p className="text-muted">El-Mansoura | 09/2024 — 11/2024</p>
+            <h5 className="fw-bold">Front-End Developer internship - CodeAlpha</h5>
+            <p className="text-muted">Online | 11/2025 — 12/2025</p>
             <p>
-              My role during the training was to work on multiple projects, and
-              the instructor helped me channel my skills effectively, allowing
-              me to innovate and create solutions.
+              Completed a remote internship focused on challenging tasks that were new to me, which significantly expanded my practical skills in front-end development. This experience was highly beneficial and provided deep insights into real-world development scenarios.
             </p>
           </div>
-
+          <div className="mb-4">
+            <h5 className="fw-bold">Front-End Developer internship - Web Masters</h5>
+            <p className="text-muted">Online | 08/2025 — 10/2025</p>
+            <p>
+              *Worked on developing and maintaining responsive web interfaCollaborated remotely with the development
+              team to enhance user experience and UI design. <br />
+              *Applied modern front-end technologies and frameworks to improve website performance
+            </p>
+          </div>
+          <div className="mb-4">
+            <h5 className="fw-bold">Freelancing Training - ITIDA & EYouth</h5>
+            <p className="text-muted">Online | 02/2025 — 05/2025</p>
+            <p>
+              Joined a freelancing-focused scholarship where I learned how to
+              work independently, manage clients, and use platforms like Upwork
+              and Freelancer. The program improved my communication, proposal
+              writing, and time management skills.
+            </p>
+          </div>
           <div className="mb-4">
             <h5 className="fw-bold">
               Career Development - National Telecommunication Institute
@@ -37,7 +50,17 @@ export default function Resume() {
               in interviews.
             </p>
           </div>
-
+          <div className="mb-4">
+            <h5 className="fw-bold">
+              Web Developer - National Telecommunication Institute
+            </h5>
+            <p className="text-muted">El-Mansoura | 09/2024 — 11/2024</p>
+            <p>
+              My role during the training was to work on multiple projects, and
+              the instructor helped me channel my skills effectively, allowing
+              me to innovate and create solutions.
+            </p>
+          </div>
           <div className="mb-4">
             <h5 className="fw-bold">Front-End Developer - Azzrak</h5>
             <p className="text-muted">El-Mansoura | 07/2024 — 09/2024</p>
